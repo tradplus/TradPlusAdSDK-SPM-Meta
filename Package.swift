@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/facebook/FBAudienceNetwork.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPFacebookAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Meta/releases/download/15.18.0/TPFacebookAdapter-15.18.0.xcframework.zip",
-            checksum: "3480bd9241b7b9e501c52663878510d31733eee289d38e8b54b4941df1f8dfe0"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Meta/releases/download/15.19.0/TPFacebookAdapter-15.19.0.xcframework.zip",
+            checksum: "bb16c5bb9cd5f34c6441cee14ad7c5662e7e1b27120ebccc1dc2f5635d4de48a"
         ),
     ]
 )
